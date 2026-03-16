@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+data/
+logs/
+*.db
+*.log
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
